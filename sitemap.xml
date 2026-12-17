@@ -6,7 +6,6 @@
   <url><loc>https://lespetitspapierspeints.com/a-propos-de-nous/</loc><priority>0.7</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://lespetitspapierspeints.com/contact/</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://lespetitspapierspeints.com/particuliers/</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
-  <url><loc>https://lespetitspapierspeints.com/particuliers/cadeau-noel/</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
   <url><loc>https://lespetitspapierspeints.com/la-vignette/</loc><priority>0.9</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://lespetitspapierspeints.com/le-grand-format/</loc><priority>0.9</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://lespetitspapierspeints.com/le-panorama/</loc><priority>0.9</priority><changefreq>monthly</changefreq></url>
@@ -43,10 +42,9 @@
   <url><loc>https://lespetitspapierspeints.com/5-idees-fresques-murales-a-colorier-open-space/</loc><priority>0.7</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://lespetitspapierspeints.com/fresque-murale-a-colorier-scotch-ou-sticker-repositionnable/</loc><priority>0.7</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://lespetitspapierspeints.com/nos-modeles/</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
-  <url><loc>https://lespetitspapierspeints.com/mentions-legales/</loc><priority>0.2</priority><changefreq>yearly</changefreq></url>
+  <url><loc>https://lespetitspapierspeints.com/mentions-legales/</loc><lastmod>2026-12-17</lastmod><priority>0.2</priority><changefreq>yearly</changefreq></url>
   <url><loc>https://lespetitspapierspeints.com/cgu/</loc><priority>0.2</priority><changefreq>yearly</changefreq></url>
   <url><loc>https://lespetitspapierspeints.com/politique-de-confidentialite/</loc><priority>0.2</priority><changefreq>yearly</changefreq></url>
-  <url><loc>https://lespetitspapierspeints.com/animation-arbre-de-noel-cse/</loc><lastmod>2026-10-23</lastmod><priority>0.7</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://lespetitspapierspeints.com/decoration-murale-geante-personnalisee/</loc><lastmod>2026-10-25</lastmod><priority>0.7</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://lespetitspapierspeints.com/cadeau-de-naissance-original/</loc><lastmod>2026-10-27</lastmod><priority>0.7</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://lespetitspapierspeints.com/animation-fin-annee-entreprise/</loc><lastmod>2026-10-29</lastmod><priority>0.7</priority><changefreq>monthly</changefreq></url>
@@ -66,4 +64,5 @@
   <url><loc>https://lespetitspapierspeints.com/decoration-murale-erp-norme-m1/</loc><lastmod>2026-11-26</lastmod><priority>0.7</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://lespetitspapierspeints.com/amenagement-gare-espace-familles/</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://lespetitspapierspeints.com/decoration-creche/</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://lespetitspapierspeints.com/cgv/</loc><lastmod>2026-12-17</lastmod><priority>0.3</priority><changefreq>yearly</changefreq></url>
 </urlset>
